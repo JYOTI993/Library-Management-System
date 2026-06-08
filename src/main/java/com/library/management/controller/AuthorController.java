@@ -41,8 +41,8 @@ public class AuthorController {
 
     // Delete Author
     @DeleteMapping("/{id}")
-    public String deleteAuthor(@PathVariable Long id) {
-        authorService.deleteAuthor(id);
-        return "Author Deleted Successfully";
+    public String deleteAuthor(@PathVariable Long authorId) {
+        authorService.deleteAuthor(authorId);
+        return "Author Deleted Success";
     }
 }
